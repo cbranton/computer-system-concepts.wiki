@@ -1,10 +1,12 @@
 
+Computer Systems Concepts provides an integrated introduction to computer systems fundamentals. The course is intended to serve as a one semester substitute for dedicated undergraduate courses in Computer Organization and Operating Systems. 
 
-Computer Systems Concepts provides an integrated introduction to computer systems fundamentals. The course is intended to serve as a one semester substitute for dedicated undergraduate courses in Computer Organization and Operating Systems. Topics include 
+The overall purpose of the course is to give students a basic understanding of computer hardware and the software that connects the hardware to application programs. Topics include 
+
 * basics of electricity and electronics, 
 * computer architecture and major components, 
-* introduction to programming in C and C++
-* operating system concepts and implementation techniques,
+* Introduction to programming in C and C++. C and C++ are the languages of choice for system-level programming. Unlike VM-hosted languages like Java, or interpreted languages like Python, C/C++ are more tightly bound to system hardware. Learning how they work requires greater knowledge of OS service than other languages, and allows greater access to them
+* Operating system (OS) concepts and implementation techniques. The focus of the OS portion of the course is computer subsystems and their managers.
 * network theory, concepts and techniques.
 
 ## Course objectives
