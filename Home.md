@@ -1,0 +1,42 @@
+
+
+Computer Systems Concepts provides an integrated introduction to computer systems fundamentals. The course is intended to serve as a one semester substitute for dedicated undergraduate courses in Computer Organization and Operating Systems. Topics include 
+* basics of electricity and electronics, 
+* computer architecture and major components, 
+* introduction to programming in C and C++
+* operating system concepts and implementation techniques,
+* network theory, concepts and techniques.
+
+## Course objectives
+
+The goal of this course is to familiarize students with the fundamentals of operating systems, computer hardware, and systems programming. Students finishing this course should be able to: 
+ 
+1. Develop, compile, execute and debug simple programs using C++;
+2. Distinguish between current commonly used operating systems and their capabilities;
+3. Name and define the primary subsystems of a modern computer, and the corresponding OS management components;
+4. Utilize a command shell to accomplish common computer management tasks;
+5. List and define the primary issues of resource management and scheduling, and techniques for managing them;
+6. Understand storage of integer and floating-point numeric values;
+7. Discuss factors effecting computer system performance.
+
+Course Materials
+
+One objective of this course is to minimize expense for students. There is no required text. We utilize a number of open source resources instead.
+
+We will begin by studying some of the electronics concepts used in computers. (This is optional, but has proven very helpful to students' understanding of hardware concepts. Students will need tools and components comparable to what is contained in the [Elegoo Uno Super Starter Kit](https://www.elegoo.com/collections/uno-r3-starter-kits/products/elegoo-uno-project-super-starter-kit)
+ It is not necessary to have this particular brand or model. Anything with Arduino, bread board, LEDs, buttons, resistors, and some misc. sensors and motors will do. For example, the [official Arduino starter kit](https://store.arduino.cc/usa/arduino-starter-kit would work as well).  
+The tutorial manual for the Elegoo kit can be downloaded from their download page. https://www.elegoo.com/download/  
+
+Much of the electronics work is based on the first 10 lessons or so in that document. 
+
+Students will need access to a Unix-like operating system. Students using a Windows computer may wish to install the Windows Subsystem for Linux (WSL). MacOS qualifies as it is. 
+
+## Sample schedule
+
+The list of specific topics generally varies with the interests and needs of the class. A typical structure for a 16 week semester is:
+
+Week 1-4:	Hardware and electronics
+Week 5-8:	Memory hierarchy and executing programs
+Week 9-12:	Operating systems components
+Week 13-16:	Advanced topics
+
