@@ -1,5 +1,5 @@
 
-Computer Systems Concepts provides an integrated introduction to computer systems fundamentals. The course is intended to serve as a one semester substitute for dedicated undergraduate courses in Computer Organization and Operating Systems. 
+Computer System Concepts provides an integrated introduction to computer systems fundamentals. The course is intended to serve as a one semester substitute for dedicated undergraduate courses in Computer Organization and Operating Systems. 
 
 The overall purpose of the course is to give students a basic understanding of computer hardware and the software that connects the hardware to application programs. Topics include 
 
