@@ -1,3 +1,4 @@
+![](./img/alu.png)
 
 Computer System Concepts provides an integrated introduction to computer systems fundamentals. The course is intended to serve as a one semester substitute for dedicated undergraduate courses in Computer Organization and Operating Systems. 
 
@@ -21,7 +22,7 @@ The goal of this course is to familiarize students with the fundamentals of oper
 6. Understand storage of integer and floating-point numeric values;
 7. Discuss factors effecting computer system performance.
 
-Course Materials
+## Course Materials
 
 One objective of this course is to minimize expense for students. There is no required text. We utilize a number of open source resources instead.
 
@@ -31,14 +32,19 @@ The tutorial manual for the Elegoo kit can be downloaded from their download pag
 
 Much of the electronics work is based on the first 10 lessons or so in that document. 
 
-Students will need access to a Unix-like operating system. Students using a Windows computer may wish to install the Windows Subsystem for Linux (WSL). MacOS qualifies as it is. 
+Students will need access to a Unix-like operating system. Students using a Windows computer may wish to install the Windows Subsystem for Linux (WSL). MacOS qualifies as it is.
+
+## Resources for the course
+
+This course is taught largely with open source materials. A list of helpful resources can be found [here](./resources.md). We will use these as needed as references for our journey.
 
 ## Sample schedule
 
 The list of specific topics generally varies with the interests and needs of the class. A typical structure for a 16 week semester is:
 
-Week 1-4:	Hardware and electronics
-Week 5-8:	Memory hierarchy and executing programs
-Week 9-12:	Operating systems components
-Week 13-16:	Advanced topics
+[Week 1-4:  Hardware and electronics](./1-hardware/Unit1.md)  
+[Week 5-8:  Memory hierarchy and executing programs](./2-ccpp/Unit2.md)  
+[Week 9-12:  Operating systems components](./3-os/Unit3.md)  
+[Week 13-16: Advanced topics](./4-advanced-topics/Unit4.md)  
 
+Each unit combines material on the relevant topics with hands-on experiences intended to reinforce the concepts. For example, Unit 1 features electronics exercises with Arduino microcontrollers. Unit 2 combines memory hierarchy and compiler toolchain with systems programming in C.
